@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design a charm | Your Shop Name</title>
+<meta name="description" content="Type a name, choose your colours and see your charm take shape.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='10' y='3' width='12' height='26' rx='6' fill='none' stroke='%2312403B' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <a class="brand" href="index.html" data-shop>Your Shop Name</a>
+  <nav aria-label="Main"><a href="design.html" aria-current=page>Design a charm</a><a href="index.html#colours">Colour ideas</a><a href="index.html#prices-title">Prices</a></nav>
+  <button class="bagbtn" type="button" data-bag>Bag <b data-count>0</b></button>
+</header>
+<main id="main">
+<div class="bench">
+  <div class="steps">
+    <h1>Design a charm</h1>
+    <p>The picture changes with every choice you make.</p>
+    <fieldset class="step"><legend>Name</legend>
+      <div class="two">
+        <div><label for="name-a">First name <span id="len-a"></span></label><input class="field" id="name-a" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="hint"></div>
+        <div><label for="name-b">Second name, if you like <span id="len-b"></span></label><input class="field" id="name-b" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="hint"></div>
+      </div>
+      <p class="hint" id="hint" role="status" data-say="Letters A to Z, numbers and ♥."></p>
+    </fieldset>
+    <fieldset class="step"><legend>Letter colours</legend>
+      <p id="pick-say" role="status"></p>
+      <div class="names" id="beads"></div>
+      <p class="sub">Colours</p><div class="sw" id="swatches"></div>
+      <p class="sub">Or use a mix</p><div class="chips" id="mixes"></div>
+    </fieldset>
+    <fieldset class="step"><legend>Cords</legend>
+      <p>Your first cord is included and holds the letters. Add up to three more.</p>
+      <div class="cords" id="cords"></div>
+      <p class="hint bad" id="cord-note" role="status"></p>
+    </fieldset>
+    <fieldset class="step"><legend>Clip</legend><div class="chips" id="clips" style="padding-top:18px"></div></fieldset>
+    <fieldset class="step" style="border:0"><legend>Extras</legend><div class="extras" id="extras"></div></fieldset>
+  </div>
+  <aside class="stage" aria-label="Your charm">
+    <div class="stage-in">
+      <div class="rail" aria-hidden="true"></div>
+      <div class="main" id="stage"></div>
+      <div class="total">
+        <dl><div><dt id="size"></dt><dd class="spell" id="spell"></dd></div><dd class="price" id="price"></dd></dl>
+        <div class="acts"><button class="btn" type="button" id="add">Add to bag</button><button class="btn line" type="button" id="share">Copy link</button></div>
+        <p class="note" id="act-note" role="status"></p>
+      </div>
+    </div>
+  </aside>
+</div>
+</main>
+<footer class="foot">
+  <p><strong data-shop>Your Shop Name</strong></p>
+  <p>Sample website by AMP London Group. The name, prices, delivery times and wording are examples, and no orders are taken.</p>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/charm.js"></script>
+<script src="js/site.js"></script>
+<script src="js/builder.js"></script>
+</body>
+</html>

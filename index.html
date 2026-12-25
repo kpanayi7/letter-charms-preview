@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personalised letter charms | Your Shop Name</title>
+<meta name="description" content="Personalised letter charms for bags, keys and phones, made to order.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='10' y='3' width='12' height='26' rx='6' fill='none' stroke='%2312403B' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="head">
+  <a class="brand" href="index.html" data-shop>Your Shop Name</a>
+  <nav aria-label="Main"><a href="design.html">Design a charm</a><a href="index.html#colours">Colour ideas</a><a href="index.html#prices-title">Prices</a></nav>
+  <button class="bagbtn" type="button" data-bag>Bag <b data-count>0</b></button>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="rail" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <h1>Your name, strung up nicely</h1>
+    <p>Chunky letter charms for bags, keys and phones. Type a name and watch it go on the cord.</p>
+    <form class="namebox" id="hero-form">
+      <label for="hero-name">Name, nickname or initials</label>
+      <div class="row"><input class="field" id="hero-name" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Try yours" aria-describedby="hero-hint"><button class="btn">Choose colours</button></div>
+      <p class="hint" id="hero-hint" role="status" data-say="Up to 10 letters or numbers.">Up to 10 letters or numbers.</p>
+    </form>
+  </div>
+  <div class="hero-show"><div class="main" id="hero-charm"></div></div>
+</section>
+<section class="wrap" id="colours" style="padding-bottom:36px">
+  <h2>Start from a colour idea</h2>
+  <p class="lead">Six mixes that already work together. Pick one, then swap in your own name.</p>
+</section>
+<div class="line-up"><div class="rail" aria-hidden="true"></div><ul id="sets" tabindex="0" aria-label="Colour ideas"></ul></div>
+<section class="wrap make">
+  <div><h2>Three choices and it’s yours</h2><a class="btn" href="design.html">Design a charm</a></div>
+  <ol>
+    <li><span aria-hidden="true">1</span><div><h3>Type a name</h3><p>One name or two. The price depends on the longest one.</p></div></li>
+    <li><span aria-hidden="true">2</span><div><h3>Colour every letter</h3><p>Use one of our mixes, or tap a letter and choose its colour yourself.</p></div></li>
+    <li><span aria-hidden="true">3</span><div><h3>Pick cords, a clip and extras</h3><p>Add a bow, a star or a second cord. The drawing changes as you go.</p></div></li>
+  </ol>
+</section>
+<section class="wrap cost">
+  <div><h2 id="prices-title">What it costs</h2><p class="lead">Example prices. Extras such as pearls and bows are priced as you add them.</p></div>
+  <table aria-labelledby="prices-title"><tbody id="prices"></tbody></table>
+</section>
+<section class="wrap ask">
+  <h2>Good to know</h2>
+  <div><details class="qa"><summary>How long will my charm take?<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 3v16M3 11h16"/></svg></summary><p>Example answer: each charm is made to order and posted within three working days.</p></details><details class="qa"><summary>Which letters can I have?<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 3v16M3 11h16"/></svg></summary><p>A to Z, 0 to 9 and a heart. To add a heart, copy and paste this one: ♥. A name can be up to ten characters.</p></details><details class="qa"><summary>What can I clip it to?<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 3v16M3 11h16"/></svg></summary><p>Bags, keys, zips and pushchairs. Add the free phone loop and it fits behind a phone case too.</p></details><details class="qa"><summary>Can I send it back?<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 3v16M3 11h16"/></svg></summary><p>Example answer: personalised charms can’t be returned if you change your mind, so please check the spelling. If it arrives damaged or wrong, we’ll put it right.</p></details><details class="qa"><summary>Is it safe for small children?<svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M11 3v16M3 11h16"/></svg></summary><p>No. Charms have small parts and cords, so keep them away from babies and children under three.</p></details></div>
+</section>
+</main>
+<footer class="foot">
+  <p><strong data-shop>Your Shop Name</strong></p>
+  <p>Sample website by AMP London Group. The name, prices, delivery times and wording are examples, and no orders are taken.</p>
+</footer>
+<script src="js/config.js"></script>
+<script src="js/charm.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
